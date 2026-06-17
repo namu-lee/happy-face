@@ -10,7 +10,7 @@ This repository implements a DeepX camera pipeline that makes detected faces app
 - `/home/orangepi/dx-all-suite/dx-runtime/venv-dx-runtime/bin/python src/main.py --image <image> --output /tmp/out.jpg --no-window --show-debug`: run an image-mode smoke test.
 - `python3 -m py_compile src/main.py`: check Python syntax without requiring DeepX hardware.
 - `./scripts/run.sh --profile-timing --profile-threshold-ms 80`: print slow-frame timing diagnostics.
-- `python3 scripts/download_models.py --model <name>` and `python3 scripts/compile_deepx_models.py --model <name>`: legacy helpers for ONNX download/DXNN compilation.
+- `python3 scripts/compile_deepx_models.py --model <name>`: legacy helper for DXNN compilation experiments.
 
 ## Coding Style & Naming Conventions
 
